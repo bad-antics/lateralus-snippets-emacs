@@ -1,0 +1,15 @@
+// lateralus-snippets-emacs/main.ltl
+//
+// Emacs yasnippet pack for Lateralus.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-snippets-emacs v0.1.0")
+    io::println("Emacs yasnippet pack for Lateralus.")
+    0
+}
